@@ -1,0 +1,4 @@
+{"level":"info","message":"Application started","port":9090,"timestamp":"2026-06-07T10:07:01.125Z"}
+{"ip":"127.0.0.1","level":"warn","message":"Failed login attempt","time":"2026-06-07T10:07:10.600Z","timestamp":"2026-06-07T10:07:10.600Z","username":"hacker"}
+{"ip":"127.0.0.1","level":"warn","message":"Failed login attempt","time":"2026-06-07T10:07:10.670Z","timestamp":"2026-06-07T10:07:10.670Z","username":"testuser"}
+{"ip":"127.0.0.1","level":"info","message":"Successful login","timestamp":"2026-06-07T10:07:35.037Z","username":"demouser"}
